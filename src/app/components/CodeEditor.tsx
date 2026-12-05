@@ -17,7 +17,7 @@ export function CodeEditor({ value, language, path }: CodeEditorProps) {
       path={path}
       language={language}
       value={value}
-      theme={settings.theme === "dark" ? "jardecompiler-dark" : "jardecompiler-light"}
+      theme={settings.theme === "dark" ? "devclassify-dark" : "devclassify-light"}
       loading={
         <div className="flex h-full items-center justify-center gap-2 text-sm text-muted">
           <Loader2 size={16} className="animate-spin" />

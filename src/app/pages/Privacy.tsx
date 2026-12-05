@@ -29,7 +29,7 @@ const CONTENT = {
       {
         heading: "Local storage",
         body: [
-          "The application can store the following entries in your browser local storage: interface preferences such as theme, language, editor settings and the selected engine under the key jardecompiler.settings.v1, and your storage choice under the key jardecompiler.consent.v1.",
+          "The application can store the following entries in your browser local storage: interface preferences such as theme, language, editor settings and the selected engine under the key devclassify.settings.v1, and your storage choice under the key devclassify.consent.v1.",
           "These entries stay on your device and are not sent to the operator. They contain no archive data, no source code and no analysis results. You can delete them at any time through your browser settings or by resetting preferences in the application.",
           "If you choose essential only, preferences are kept in memory for the current tab and are not written to persistent storage.",
         ],
@@ -101,7 +101,7 @@ const CONTENT = {
       {
         heading: "Lokaler Speicher",
         body: [
-          "Die Anwendung kann folgende Einträge im lokalen Speicher deines Browsers ablegen: Oberflächen-Einstellungen wie Design, Sprache, Editor-Optionen und gewählte Engine unter dem Schlüssel jardecompiler.settings.v1 sowie deine Speicher-Wahl unter dem Schlüssel jardecompiler.consent.v1.",
+          "Die Anwendung kann folgende Einträge im lokalen Speicher deines Browsers ablegen: Oberflächen-Einstellungen wie Design, Sprache, Editor-Optionen und gewählte Engine unter dem Schlüssel devclassify.settings.v1 sowie deine Speicher-Wahl unter dem Schlüssel devclassify.consent.v1.",
           "Diese Einträge bleiben auf deinem Gerät und werden nicht an den Betreiber gesendet. Sie enthalten keine Archivdaten, keinen Quellcode und keine Analyseergebnisse. Du kannst sie jederzeit über die Browsereinstellungen oder durch Zurücksetzen der Einstellungen in der Anwendung löschen.",
           "Wählst du Nur das Nötigste, bleiben Einstellungen nur im Speicher des aktuellen Tabs und werden nicht dauerhaft gespeichert.",
         ],

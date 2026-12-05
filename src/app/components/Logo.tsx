@@ -5,7 +5,7 @@ export function Logo({ size = 34 }: { size?: number }) {
       height={size}
       viewBox="0 0 64 64"
       role="img"
-      aria-label="JarDecompiler logo"
+      aria-label="DevClassify logo"
       className="shrink-0"
     >
       <rect width="64" height="64" rx="14" fill="#0b0f14" />

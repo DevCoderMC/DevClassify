@@ -9,13 +9,13 @@ const CONTENT = {
       {
         heading: "Scope",
         body: [
-          "These terms apply to the use of the JarDecompiler web application. By using the application, you agree to these terms. If you do not agree, do not use the application.",
+          "These terms apply to the use of the DevClassify web application. By using the application, you agree to these terms. If you do not agree, do not use the application.",
         ],
       },
       {
         heading: "Description of the service",
         body: [
-          "JarDecompiler is a free, browser-based tool that reads Java archives and class files, reconstructs source code, reports static obfuscation signals and packages a downloadable project. Processing happens on your device. The application is provided as a convenience for reading, auditing and learning.",
+          "DevClassify is a free, browser-based tool that reads Java archives and class files, reconstructs source code, reports static obfuscation signals and packages a downloadable project. Processing happens on your device. The application is provided as a convenience for reading, auditing and learning.",
         ],
       },
       {
@@ -77,13 +77,13 @@ const CONTENT = {
       {
         heading: "Geltungsbereich",
         body: [
-          "Diese Bedingungen gelten für die Nutzung der Webanwendung JarDecompiler. Mit der Nutzung der Anwendung stimmst du diesen Bedingungen zu. Wenn du nicht zustimmst, nutze die Anwendung nicht.",
+          "Diese Bedingungen gelten für die Nutzung der Webanwendung DevClassify. Mit der Nutzung der Anwendung stimmst du diesen Bedingungen zu. Wenn du nicht zustimmst, nutze die Anwendung nicht.",
         ],
       },
       {
         heading: "Leistungsbeschreibung",
         body: [
-          "JarDecompiler ist ein kostenloses, browserbasiertes Werkzeug, das Java-Archive und Klassendateien liest, Quellcode rekonstruiert, statische Hinweise auf Verschleierung meldet und ein herunterladbares Projekt packt. Die Verarbeitung erfolgt auf deinem Gerät. Die Anwendung wird als Hilfe zum Lesen, Prüfen und Lernen bereitgestellt.",
+          "DevClassify ist ein kostenloses, browserbasiertes Werkzeug, das Java-Archive und Klassendateien liest, Quellcode rekonstruiert, statische Hinweise auf Verschleierung meldet und ein herunterladbares Projekt packt. Die Verarbeitung erfolgt auf deinem Gerät. Die Anwendung wird als Hilfe zum Lesen, Prüfen und Lernen bereitgestellt.",
         ],
       },
       {

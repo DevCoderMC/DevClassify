@@ -31,7 +31,7 @@ export function processArchive(
       : `req-${Date.now()}-${Math.random().toString(16).slice(2)}`;
   const worker = new Worker(new URL("../../core/worker/decompile.worker.ts", import.meta.url), {
     type: "module",
-    name: "jardecompiler-worker",
+    name: "devclassify-worker",
   });
 
   let settled = false;

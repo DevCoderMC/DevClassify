@@ -1,4 +1,4 @@
-# JarDecompiler
+# DevClassify
 
 A browser-based Java decompiler and deobfuscation workbench. Load a JAR, ZIP or a single `.class` file, parse the class format, reconstruct readable Java, review obfuscation signals and export a project. Everything runs on the device.
 
@@ -23,7 +23,7 @@ There is no backend, no API, no database, no account system, no analytics, no te
 
 - Archives are read in the browser and processed in memory inside a Web Worker.
 - Archive contents and reconstructed source are never uploaded, never written to `localStorage`, IndexedDB, Cache Storage or the Origin Private File System, and are discarded when the tab is reloaded or closed.
-- `localStorage` is used only for interface settings (`jardecompiler.settings.v1`) and the storage choice (`jardecompiler.consent.v1`), and only after the choice allows preferences. Choosing "Essential only" removes stored preferences and keeps the app in memory for the current tab.
+- `localStorage` is used only for interface settings (`devclassify.settings.v1`) and the storage choice (`devclassify.consent.v1`), and only after the choice allows preferences. Choosing "Essential only" removes stored preferences and keeps the app in memory for the current tab.
 - All Monaco workers are bundled and loaded from the same origin. No CDN, no external font and no third-party script is requested.
 - Production responses set a strict Content Security Policy. See `vercel.json`.
 

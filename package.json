@@ -1,5 +1,5 @@
 {
-  "name": "jardecompiler",
+  "name": "devclassify",
   "private": true,
   "version": "1.0.0",
   "description": "Browser-based Java JAR decompiler and deobfuscation workbench. All processing stays on your machine.",

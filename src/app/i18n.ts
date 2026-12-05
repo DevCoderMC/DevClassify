@@ -6,7 +6,7 @@ export const LANGUAGES: Array<{ id: Language; label: string }> = [
 ];
 
 const en = {
-  "brand.name": "JarDecompiler",
+  "brand.name": "DevClassify",
   "brand.tagline": "Java decompiler workbench",
   "brand.credit": "Developed and coded by DevCoder",
   "brand.made": "Made with care by DevCoder",
@@ -55,7 +55,7 @@ const en = {
   "hero.badge": "100% client-side",
   "hero.title": "Decompile Java archives without leaving your browser",
   "hero.subtitle":
-    "Load a JAR, ZIP or a single class file. JarDecompiler parses the bytecode, reconstructs readable Java source, flags obfuscation signals and packages a project you can export. Nothing is uploaded.",
+    "Load a JAR, ZIP or a single class file. DevClassify parses the bytecode, reconstructs readable Java source, flags obfuscation signals and packages a project you can export. Nothing is uploaded.",
   "hero.cta": "Decompile an archive",
   "hero.ctaSecondary": "How it works",
   "hero.stat.local": "Local processing",
@@ -229,19 +229,19 @@ const en = {
 
   "cookies.title": "A short note about storage",
   "cookies.body":
-    "JarDecompiler has no tracking cookies and no analytics. It can store your theme, language, editor preferences and this choice in your browser. Archive contents and decompiled sources are never stored.",
+    "DevClassify has no tracking cookies and no analytics. It can store your theme, language, editor preferences and this choice in your browser. Archive contents and decompiled sources are never stored.",
   "cookies.accept": "Accept preferences",
   "cookies.reject": "Essential only",
   "cookies.settings": "Settings",
   "cookies.learn": "Privacy policy",
   "cookies.essential": "Essential only means the app still remembers nothing beyond this tab.",
 
-  "about.title": "About JarDecompiler",
+  "about.title": "About DevClassify",
   "about.lead":
     "A browser-first Java decompiler and deobfuscation workbench. Built for reading, auditing and learning from compiled archives without sending them anywhere.",
   "about.what": "What it does",
   "about.whatBody":
-    "JarDecompiler reads the class file format, decodes bytecode, builds control-flow graphs, runs symbolic stack analysis and reconstructs Java source. A separate static analysis reports obfuscation signals. The project exporter packages sources, resources, build files and reports.",
+    "DevClassify reads the class file format, decodes bytecode, builds control-flow graphs, runs symbolic stack analysis and reconstructs Java source. A separate static analysis reports obfuscation signals. The project exporter packages sources, resources, build files and reports.",
   "about.credit": "Credits",
   "about.creditBody": "Developed and coded by DevCoder. Made with care for people who need to understand what a JAR actually contains.",
   "about.stack": "Technology",
@@ -279,7 +279,7 @@ const en = {
 export type MessageKey = keyof typeof en;
 
 const de: Record<MessageKey, string> = {
-  "brand.name": "JarDecompiler",
+  "brand.name": "DevClassify",
   "brand.tagline": "Java-Decompiler-Werkbank",
   "brand.credit": "Entwickelt und programmiert von DevCoder",
   "brand.made": "Mit Sorgfalt erstellt von DevCoder",
@@ -328,7 +328,7 @@ const de: Record<MessageKey, string> = {
   "hero.badge": "100 % clientseitig",
   "hero.title": "Java-Archive dekompilieren, ohne den Browser zu verlassen",
   "hero.subtitle":
-    "Lade ein JAR, ein ZIP oder eine einzelne Klassendatei. JarDecompiler liest den Bytecode, rekonstruiert lesbaren Java-Quelltext, markiert Hinweise auf Verschleierung und packt ein exportierbares Projekt. Nichts wird hochgeladen.",
+    "Lade ein JAR, ein ZIP oder eine einzelne Klassendatei. DevClassify liest den Bytecode, rekonstruiert lesbaren Java-Quelltext, markiert Hinweise auf Verschleierung und packt ein exportierbares Projekt. Nichts wird hochgeladen.",
   "hero.cta": "Archiv dekompilieren",
   "hero.ctaSecondary": "So funktioniert es",
   "hero.stat.local": "Lokale Verarbeitung",
@@ -503,19 +503,19 @@ const de: Record<MessageKey, string> = {
 
   "cookies.title": "Ein kurzer Hinweis zum Speicher",
   "cookies.body":
-    "JarDecompiler hat keine Tracking-Cookies und keine Analytik. Es kann Design, Sprache, Editor-Einstellungen und diese Wahl in deinem Browser speichern. Archivinhalte und dekompilierte Quellen werden niemals gespeichert.",
+    "DevClassify hat keine Tracking-Cookies und keine Analytik. Es kann Design, Sprache, Editor-Einstellungen und diese Wahl in deinem Browser speichern. Archivinhalte und dekompilierte Quellen werden niemals gespeichert.",
   "cookies.accept": "Einstellungen erlauben",
   "cookies.reject": "Nur das Nötigste",
   "cookies.settings": "Einstellungen",
   "cookies.learn": "Datenschutzerklärung",
   "cookies.essential": "Nur das Nötigste bedeutet, dass die App über diesen Tab hinaus nichts behält.",
 
-  "about.title": "Über JarDecompiler",
+  "about.title": "Über DevClassify",
   "about.lead":
     "Eine browserbasierte Java-Decompiler- und Deobfuskierungs-Werkbank. Gebaut, um kompilierte Archive zu lesen, zu prüfen und daraus zu lernen, ohne sie irgendwohin zu senden.",
   "about.what": "Was es tut",
   "about.whatBody":
-    "JarDecompiler liest das Klassenformat, dekodiert Bytecode, baut Kontrollflussgraphen, führt symbolische Stack-Analyse aus und rekonstruiert Java-Quelltext. Eine getrennte statische Analyse meldet Hinweise auf Verschleierung. Der Projekt-Export packt Quellen, Ressourcen, Build-Dateien und Berichte.",
+    "DevClassify liest das Klassenformat, dekodiert Bytecode, baut Kontrollflussgraphen, führt symbolische Stack-Analyse aus und rekonstruiert Java-Quelltext. Eine getrennte statische Analyse meldet Hinweise auf Verschleierung. Der Projekt-Export packt Quellen, Ressourcen, Build-Dateien und Berichte.",
   "about.credit": "Danksagung",
   "about.creditBody": "Entwickelt und programmiert von DevCoder. Mit Sorgfalt für Menschen, die verstehen müssen, was in einem JAR wirklich steckt.",
   "about.stack": "Technik",

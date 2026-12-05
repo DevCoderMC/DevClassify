@@ -46,7 +46,7 @@ const sharedRules: monaco.editor.ITokenThemeRule[] = [
   { token: "operator", foreground: "cbd5e1" },
 ];
 
-monaco.editor.defineTheme("jardecompiler-dark", {
+monaco.editor.defineTheme("devclassify-dark", {
   base: "vs-dark",
   inherit: true,
   rules: sharedRules,
@@ -73,7 +73,7 @@ monaco.editor.defineTheme("jardecompiler-dark", {
   },
 });
 
-monaco.editor.defineTheme("jardecompiler-light", {
+monaco.editor.defineTheme("devclassify-light", {
   base: "vs",
   inherit: true,
   rules: [

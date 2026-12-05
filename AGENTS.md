@@ -1,6 +1,6 @@
 # Project notes
 
-JarDecompiler is a static React and TypeScript application. All archive processing happens in the browser and in a Web Worker.
+DevClassify is a static React and TypeScript application. All archive processing happens in the browser and in a Web Worker.
 
 - Keep processing client-side. Do not add a backend, upload path, analytics, telemetry or external processing API.
 - Do not persist archive contents, reconstructed source or analysis results. Only interface preferences and consent may use `localStorage`.

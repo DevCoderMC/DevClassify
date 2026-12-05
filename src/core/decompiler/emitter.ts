@@ -766,7 +766,7 @@ export function emitClass(file: ClassFile, options: EmitOptions): EmitResult {
   }
 
   const out: string[] = [];
-  out.push(`// Decompiled by JarDecompiler (built-in engine)`);
+  out.push(`// Decompiled by DevClassify (built-in engine)`);
   out.push(`// Original class: ${file.thisClass.replace(/\//g, ".")} (Java ${file.javaVersion})`);
   if (warnings.length > 0) {
     out.push("//");
